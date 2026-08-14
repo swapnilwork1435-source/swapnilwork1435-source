@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Swapnil ⚡</h1>
 
-<h3 align="center">✨ A passionate developer from India</h3>
+<h3 align="center">Building at the intersection of AI • Software • Hardware</h3>
 
 <br>
 
@@ -17,49 +17,114 @@
 
 <br clear="right">
 
-## 🌐 Connect With Me
+---
 
-<p align="left">
-<a href="https://instagram.com/_swapnil_1435">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white">
-</a>
+## 🚀 Featured Projects
 
-<a href="https://linkedin.com/in/swapnil-tumbanwad">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white">
-</a>
+### ☀️ Solar CME Prediction System
+ML-powered system for predicting Coronal Mass Ejection risk using solar data and real-time information.
 
-<a href="mailto:swapnil.work1435@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white">
-</a>
-</p>
+**Python • Scikit-learn • Flask • NASA API • Chart.js**
 
-## 💻 Tech Stack
+### 🌍 Air Quality Prediction System
+ML application that combines real-time environmental data with predictive modeling.
 
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="45" height="45"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="45" height="45"/>
-</p>
+**Python • Scikit-learn • REST APIs**
 
-## 📊 GitHub Stats
+### 🌱 Multi-Crop Weeding Machine
+Engineering project focused on developing an intelligent mechanical solution for inter-row and intra-row weed removal.
 
-![](https://github-readme-stats.shion.dev/api?username=swapnilwork1435-source&theme=dark&hide_border=false&include_all_commits=false&count_private=false)
-
-![](https://streak-stats.demolab.com/?user=swapnilwork1435-source&theme=dark&hide_border=false)
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=swapnilwork1435-source&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+**Mechanical Design • Automation • Engineering**
 
 ---
 
-![](https://komarev.com/ghpvc/?username=swapnilwork1435-source&icon=0&color=0)
+## 💻 Tech Stack
+
+### 👨‍💻 Languages
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="45"/>
+</p>
+
+### 🤖 AI / Data
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="45"/>
+</p>
+
+### 🌐 Web & Tools
+
+<p>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="45"/>
+</p>
+
+---
+
+## 🏆 Highlights
+
+🏆 **Hackathon Winner**  
+🤖 **Machine Learning Intern**  
+🏀 **Basketball Team Captain**  
+⚙️ **SAEINDIA TIFAN 2027 Team**
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img src="https://github-readme-stats.shion.dev/api?username=swapnilwork1435-source&theme=dark&hide_border=true&include_all_commits=false&count_private=false" />
+
+<br>
+
+<img src="https://streak-stats.demolab.com/?user=swapnilwork1435-source&theme=dark&hide_border=true" />
+
+<br>
+
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swapnilwork1435-source&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+
+<a href="https://github.com/swapnilwork1435-source">
+<img src="https://cdn.simpleicons.org/github/white" width="35"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://linkedin.com/in/swapnil-tumbanwad">
+<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="35"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="https://instagram.com/_swapnil_1435">
+<img src="https://cdn.simpleicons.org/instagram/E4405F" width="35"/>
+</a>
+&nbsp;&nbsp;&nbsp;
+
+<a href="mailto:swapnil.work1435@gmail.com">
+<img src="https://cdn.simpleicons.org/gmail/EA4335" width="35"/>
+</a>
+
+</p>
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=swapnilwork1435-source&color=blue&style=flat-square" />
+</p>
