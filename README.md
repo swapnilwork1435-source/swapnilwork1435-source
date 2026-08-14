@@ -91,13 +91,7 @@
 
 ---
 
-## ⭐ Popular Repositories
 
-<p align="left">
-
-<a href="https://github.com/swapnilwork1435-source/Leet-Solutions">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=swapnilwork1435-source&repo=Leet-Solutions&theme=dark&hide_border=true"/>
-</a>
 
 </p>
 
