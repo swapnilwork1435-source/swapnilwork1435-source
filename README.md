@@ -71,16 +71,6 @@
 
 ---
 
-## ⭐ Popular Repositories
-
-<p align="left">
-
-<a href="https://github.com/swapnilwork1435-source/Leet-Solutions">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=swapnilwork1435-source&repo=Leet-Solutions&theme=dark&hide_border=true"/>
-</a>
-
-</p>
-
 ---
 
 ## 📊 GitHub Stats
@@ -96,6 +86,18 @@
 <br><br>
 
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swapnilwork1435-source&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact"/>
+
+</p>
+
+---
+
+## ⭐ Popular Repositories
+
+<p align="left">
+
+<a href="https://github.com/swapnilwork1435-source/Leet-Solutions">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=swapnilwork1435-source&repo=Leet-Solutions&theme=dark&hide_border=true"/>
+</a>
 
 </p>
 
