@@ -1,5 +1,3 @@
-img align="right" alt="Coding" width="400" src="https://imgs.search.brave.com/pt-U6y3HYMieUyuZeR8qloq-H49O175c_D1FOUJ_DxY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hbml5/dWtpLmNvbS93cC1j/b250ZW50L3VwbG9h/ZHMvMjAyMy8wOS9h/bml5dWtpLWdvam8t/c2F0b3J1LWdpZi0x/OS5naWY.gif"
-
 # 💫 About Me:
 🔭 Building: intelligent systems that solve real problems<br>🌱 Learning: AI/ML, software, embedded systems & automation<br>🧠 Mindset: Learn → Build → Break → Debug → Repeat<br>🧩 I enjoy: connecting technologies to create something useful<br>🚀 Goal: Turn ideas into things that actually work<br>⚡ Outside tech: Basketball 🏀 • Guitar 🎸 • Art 🎨
 
