@@ -1,8 +1,6 @@
-<h1 align="center">Hi, I'm Swapnil ⚡</h1>
+![GitSkins Animated Hero](https://www.gitskins.com/api/section/hero?username=swapnilwork1435-source&theme=github-dark&style=aura)
 
-<h3 align="center">Building at the intersection of AI • Software • Hardware</h3>
 
-<br>
 
 ## 💫 About Me
 
@@ -44,19 +42,7 @@
 
 ---
 
-## 💻 Tech Stack
-
-<p align="left">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="42"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="42"/>
-</p>
+![GitSkins Animated Stack](https://www.gitskins.com/api/section/stack?username=swapnilwork1435-source&theme=github-dark&style=aura)
 
 ## 🌐 Web & Tools
 
@@ -73,24 +59,7 @@
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-
-<img src="https://github-readme-stats.shion.dev/api?username=swapnilwork1435-source&theme=dark&hide_border=true&include_all_commits=false&count_private=false"/>
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=swapnilwork1435-source&theme=dark&hide_border=true"/>
-
-<br><br>
-
-<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=swapnilwork1435-source&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact"/>
-
-</p>
-
----
-
+![GitSkins Animated Stats](https://www.gitskins.com/api/section/stats?username=swapnilwork1435-source&theme=github-dark&style=aura)
 
 
 </p>
@@ -100,3 +69,7 @@
 <p align="center">
 <img src="https://komarev.com/ghpvc/?username=swapnilwork1435-source&color=blue&style=flat-square"/>
 </p>
+
+
+
+![GitSkins Animated Highlights](https://www.gitskins.com/api/section/highlights?username=swapnilwork1435-source&theme=github-dark&style=aura)
